@@ -18,17 +18,17 @@ charset-normalizer==3.5.3
     #   requests
 click==8.5.1
     # via uvicorn
-cryptography==51.0.0
+cryptography==51.0.1
     # via pdfminer-six
-fastapi==0.165.0
+fastapi==0.166.0
     # via -r requirements.in
 h11==0.16.0
     # via uvicorn
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   requests
-opentelemetry-api==1.45.3
+opentelemetry-api==1.46.1
     # via fastapi
 pdfminer-six==20260107
     # via pdfplumber
@@ -65,5 +65,5 @@ typing-inspection==0.4.5
     #   pydantic
 urllib3==2.8.0
     # via requests
-uvicorn==0.55.0
+uvicorn==0.56.0
     # via -r requirements.in
